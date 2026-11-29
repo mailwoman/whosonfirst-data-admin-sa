@@ -9,7 +9,21 @@
     "geom:bbox":"41.96357,19.5773,41.96357,19.5773",
     "geom:latitude":19.5773,
     "geom:longitude":41.96357,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"10972263",
+    "gn:asciiname":"Sabt Alalayah",
+    "gn:country_code":"SA",
+    "gn:dem":1989,
+    "gn:elevation":2800,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11670045,
+    "gn:latitude":19.5773,
+    "gn:longitude":41.96357,
+    "gn:modification_date":"2020-06-26",
+    "gn:name":"Sabt Alalayah",
     "gn:population":100000,
+    "gn:timezone":"Asia/Riyadh",
     "iso:country":"SA",
     "mailwoman:sources":[
         {
@@ -30,6 +44,11 @@
         {
             "citation":"The hierarchy of WOF county 1108720673 (Balqarn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11670045: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11670045"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +75,7 @@
         }
     ],
     "wof:id":9895093094,
-    "wof:lastmodified":1795747277,
+    "wof:lastmodified":1795933095,
     "wof:name":"Sabt Alalayah",
     "wof:parent_id":1108720673,
     "wof:placetype":"locality",
