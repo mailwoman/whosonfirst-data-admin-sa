@@ -9,7 +9,20 @@
     "geom:bbox":"44.468,17.75558,44.468,17.75558",
     "geom:latitude":17.75558,
     "geom:longitude":44.468,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"10972375",
+    "gn:asciiname":"Al Mash'iliyah",
+    "gn:country_code":"SA",
+    "gn:dem":1134,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12513572,
+    "gn:latitude":17.75558,
+    "gn:longitude":44.468,
+    "gn:modification_date":"2026-05-16",
+    "gn:name":"Al Mash\u2018il\u012byah",
     "gn:population":23252,
+    "gn:timezone":"Asia/Riyadh",
     "iso:country":"SA",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108720709 (Hubuna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12513572: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12513572"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895093096,
-    "wof:lastmodified":1795747277,
+    "wof:lastmodified":1795933095,
     "wof:name":"Al Mash\u2018il\u012byah",
     "wof:parent_id":1108720709,
     "wof:placetype":"locality",
