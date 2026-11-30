@@ -26,6 +26,12 @@
     "lbl:bbox":"42.46723,17.1226,42.50723,17.1626",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8701109202073: \"944ebc9b-8a36-4249-ac48-baedac7da02b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":108505
+        "gn:id":108505,
+        "ovtr:id":"944ebc9b-8a36-4249-ac48-baedac7da02b"
     },
     "wof:country":"SA",
     "wof:geomhash":"c75113b0702bac7ca7cde778e8d2f3ff",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276725643,
-    "wof:lastmodified":1566638278,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Ardah",
     "wof:parent_id":1108720753,
     "wof:placetype":"locality",

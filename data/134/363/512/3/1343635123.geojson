@@ -26,6 +26,12 @@
     "lbl:bbox":"39.38419,21.88969,39.42419,21.92969",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8369406909871: \"5d5a1d7a-8d44-4e1c-a096-92462beb19fe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":413801,
+        "ovtr:id":"5d5a1d7a-8d44-4e1c-a096-92462beb19fe",
         "wk:page":"Az_Zurra%60"
     },
     "wof:country":"SA",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343635123,
-    "wof:lastmodified":1566638180,
+    "wof:lastmodified":1796066469,
     "wof:name":"Az Zurra`",
     "wof:parent_id":1108720587,
     "wof:placetype":"locality",

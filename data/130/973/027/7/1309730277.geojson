@@ -26,6 +26,12 @@
     "lbl:bbox":"41.82889,19.35845,41.86889,19.39845",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8441892429520: \"2d5c8827-0d33-4c0f-932a-e069b14ec0ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":102568
+        "gn:id":102568,
+        "ovtr:id":"2d5c8827-0d33-4c0f-932a-e069b14ec0ac"
     },
     "wof:country":"SA",
     "wof:geomhash":"660d2f2703bf8eaf9a602dc08a22d58e",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1309730277,
-    "wof:lastmodified":1566638456,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sahil",
     "wof:parent_id":1108720633,
     "wof:placetype":"locality",

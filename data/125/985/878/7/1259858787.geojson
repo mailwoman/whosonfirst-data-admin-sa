@@ -26,6 +26,12 @@
     "lbl:bbox":"42.9585,27.42684,42.9985,27.46684",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8945344288822: \"88be4f1d-2269-43de-a3c6-d73cd7b54cc3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":396210
+        "gn:id":396210,
+        "ovtr:id":"88be4f1d-2269-43de-a3c6-d73cd7b54cc3"
     },
     "wof:country":"SA",
     "wof:geomhash":"264b6c22dd52e710f89a8705a6c1d278",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259858787,
-    "wof:lastmodified":1566638534,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Bada'i`",
     "wof:parent_id":1108720675,
     "wof:placetype":"locality",

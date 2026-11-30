@@ -26,6 +26,12 @@
     "lbl:bbox":"42.84044,16.7347,42.88044,16.7747",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8214067313403: \"a407d122-0e64-4dab-bbd6-6b4e614a52f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":410990
+        "gn:id":410990,
+        "ovtr:id":"a407d122-0e64-4dab-bbd6-6b4e614a52f7"
     },
     "wof:country":"SA",
     "wof:geomhash":"15f1a0727fb616192333ae3505780de9",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259555069,
-    "wof:lastmodified":1566638529,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ash Sha`fuliyah",
     "wof:parent_id":1108720549,
     "wof:placetype":"locality",

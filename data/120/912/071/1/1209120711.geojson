@@ -26,6 +26,12 @@
     "lbl:bbox":"37.84969,30.81497,37.88969,30.85497",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8951145565392: \"fcf74610-e6d7-498b-838d-4d0c9091c08e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":392721
+        "gn:id":392721,
+        "ovtr:id":"fcf74610-e6d7-498b-838d-4d0c9091c08e"
     },
     "wof:country":"SA",
     "wof:geomhash":"3ab47f93090d28336459b334f1c11350",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209120711,
-    "wof:lastmodified":1566638313,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qulayyib Khudr",
     "wof:parent_id":1108720635,
     "wof:placetype":"locality",

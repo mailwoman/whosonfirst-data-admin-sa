@@ -26,6 +26,12 @@
     "lbl:bbox":"43.58417,17.94361,43.62417,17.98361",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8017871946901: \"90905bf8-53f5-436b-914c-131470a5ebac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":104544
+        "gn:id":104544,
+        "ovtr:id":"90905bf8-53f5-436b-914c-131470a5ebac"
     },
     "wof:country":"SA",
     "wof:geomhash":"d877b572096dbc54579cf89fb80413f1",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226360489,
-    "wof:lastmodified":1566638578,
+    "wof:lastmodified":1796066469,
     "wof:name":"Majma`",
     "wof:parent_id":1108720797,
     "wof:placetype":"locality",

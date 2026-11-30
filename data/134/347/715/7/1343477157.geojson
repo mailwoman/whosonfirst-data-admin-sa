@@ -26,6 +26,12 @@
     "lbl:bbox":"41.57623,20.39343,41.61623,20.43343",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8408311602431: \"f7dde469-288c-4cfa-a1df-31bbb008b44b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":109638
+        "gn:id":109638,
+        "ovtr:id":"f7dde469-288c-4cfa-a1df-31bbb008b44b"
     },
     "wof:country":"SA",
     "wof:geomhash":"85c26a2fabe3f9f9059b9a0ebd14fbaf",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343477157,
-    "wof:lastmodified":1566638193,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Hasherij",
     "wof:parent_id":1108720559,
     "wof:placetype":"locality",

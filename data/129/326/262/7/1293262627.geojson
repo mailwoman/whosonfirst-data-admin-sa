@@ -26,6 +26,12 @@
     "lbl:bbox":"43.06149,29.93694,43.10149,29.97694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8152854669705: \"b6dd756d-f333-4f81-a2d7-f6820cc79db1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":393520
+        "gn:id":393520,
+        "ovtr:id":"b6dd756d-f333-4f81-a2d7-f6820cc79db1"
     },
     "wof:country":"SA",
     "wof:geomhash":"04c9aa248c6e32a6773a87a823d19254",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293262627,
-    "wof:lastmodified":1566638270,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al `Ajrumiyah",
     "wof:parent_id":1108720741,
     "wof:placetype":"locality",

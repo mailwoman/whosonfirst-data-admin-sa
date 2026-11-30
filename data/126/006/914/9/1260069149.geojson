@@ -26,6 +26,12 @@
     "lbl:bbox":"46.51333,24.76333,46.55333,24.80333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8841192387650: \"1e24ca4c-6527-4af5-ba90-fcdfc899dcb2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":0,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":105611
+        "gn:id":105611,
+        "ovtr:id":"1e24ca4c-6527-4af5-ba90-fcdfc899dcb2"
     },
     "wof:country":"SA",
     "wof:geomhash":"c0e3e49a7f9ac78b2f6d88ce754c309b",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1260069149,
-    "wof:lastmodified":1660235341,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ilb",
     "wof:parent_id":1108720543,
     "wof:placetype":"locality",

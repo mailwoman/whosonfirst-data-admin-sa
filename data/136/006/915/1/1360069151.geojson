@@ -26,6 +26,12 @@
     "lbl:bbox":"47.1921,24.22163,47.2321,24.26163",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8370208896816: \"61c63cf3-6890-43d7-b11e-1f7ac6608d42\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":414175
+        "gn:id":414175,
+        "ovtr:id":"61c63cf3-6890-43d7-b11e-1f7ac6608d42"
     },
     "wof:country":"SA",
     "wof:geomhash":"932a2afd1685514c5d6ab7fdddd21e7e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360069151,
-    "wof:lastmodified":1566638444,
+    "wof:lastmodified":1796066469,
     "wof:name":"Halaqat al `Afraj",
     "wof:parent_id":1108720595,
     "wof:placetype":"locality",

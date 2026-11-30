@@ -26,6 +26,12 @@
     "lbl:bbox":"39.68556,21.62778,39.72556,21.66778",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8614931192990: \"e5d0f53a-c75b-4a9c-9fcc-68a0c5d137ce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":110385,
+        "ovtr:id":"e5d0f53a-c75b-4a9c-9fcc-68a0c5d137ce",
         "wk:page":"Abu_%60Urwah"
     },
     "wof:country":"SA",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1326804257,
-    "wof:lastmodified":1566638140,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abu `Urwah",
     "wof:parent_id":1108720587,
     "wof:placetype":"locality",

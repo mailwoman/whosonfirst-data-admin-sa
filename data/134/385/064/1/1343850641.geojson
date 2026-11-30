@@ -26,6 +26,12 @@
     "lbl:bbox":"48.83241,26.00783,48.87241,26.04783",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8904249343513: \"09f0757c-4193-47b1-a18b-5801aa65adbd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":391623
+        "gn:id":391623,
+        "ovtr:id":"09f0757c-4193-47b1-a18b-5801aa65adbd"
     },
     "wof:country":"SA",
     "wof:geomhash":"cb4a84992a6a0b5caffed7e3caa9b206",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343850641,
-    "wof:lastmodified":1566638191,
+    "wof:lastmodified":1796066469,
     "wof:name":"Umm Rubay`ah",
     "wof:parent_id":1108720555,
     "wof:placetype":"locality",

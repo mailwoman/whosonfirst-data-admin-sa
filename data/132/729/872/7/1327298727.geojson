@@ -26,6 +26,12 @@
     "lbl:bbox":"40.54341,30.63778,40.58341,30.67778",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8621886158994: \"92546dbf-0dbe-4f3c-bffe-5777ecb46fab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":393117
+        "gn:id":393117,
+        "ovtr:id":"92546dbf-0dbe-4f3c-bffe-5777ecb46fab"
     },
     "wof:country":"SA",
     "wof:geomhash":"a289b8e6605d24b540d734d79fdce8dd",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327298727,
-    "wof:lastmodified":1566638170,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tal`at `Ammar",
     "wof:parent_id":1108720757,
     "wof:placetype":"locality",

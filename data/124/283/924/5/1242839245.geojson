@@ -26,6 +26,12 @@
     "lbl:bbox":"40.22126,30.02868,40.26126,30.06868",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8018879857084: \"45186828-0d88-43f6-b12a-67f26f308e39\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":392911
+        "gn:id":392911,
+        "ovtr:id":"45186828-0d88-43f6-b12a-67f26f308e39"
     },
     "wof:country":"SA",
     "wof:geomhash":"694829ecfca2f285f5a5fb8a67ec56d8",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242839245,
-    "wof:lastmodified":1566638508,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Qal`ah",
     "wof:parent_id":1108720757,
     "wof:placetype":"locality",

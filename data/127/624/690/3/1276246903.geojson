@@ -26,6 +26,12 @@
     "lbl:bbox":"41.53,19.86333,41.57,19.90333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8093180621101: \"fecf8dc4-559e-4b15-a2aa-8b1ea773fad7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":107598
+        "gn:id":107598,
+        "ovtr:id":"fecf8dc4-559e-4b15-a2aa-8b1ea773fad7"
     },
     "wof:country":"SA",
     "wof:geomhash":"9c5ebc40edf6dd2e8fe35c11e9ba6897",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276246903,
-    "wof:lastmodified":1566638294,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bani `Ubayd",
     "wof:parent_id":1108720679,
     "wof:placetype":"locality",

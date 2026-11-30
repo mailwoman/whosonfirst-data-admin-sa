@@ -26,6 +26,12 @@
     "lbl:bbox":"43.60056,24.56667,43.64056,24.60667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8016924665534: \"d322a5ef-9c90-4b18-8221-3fb551a4753a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":399987
+        "gn:id":399987,
+        "ovtr:id":"d322a5ef-9c90-4b18-8221-3fb551a4753a"
     },
     "wof:country":"SA",
     "wof:geomhash":"cc95f011ad7ef6ba1ba76815f305cec3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242666591,
-    "wof:lastmodified":1566638495,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rafia Uwadah",
     "wof:parent_id":1108720545,
     "wof:placetype":"locality",

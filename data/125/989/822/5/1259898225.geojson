@@ -26,6 +26,12 @@
     "lbl:bbox":"43.38948,17.81422,43.42948,17.85422",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8522592365637: \"c09369a2-6412-4cab-92a2-66dc58a69d97\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":109982
+        "gn:id":109982,
+        "ovtr:id":"c09369a2-6412-4cab-92a2-66dc58a69d97"
     },
     "wof:country":"SA",
     "wof:geomhash":"3047efb75ce05c375904a73a828b7be9",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259898225,
-    "wof:lastmodified":1566638545,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al `Ayfah",
     "wof:parent_id":1108720797,
     "wof:placetype":"locality",

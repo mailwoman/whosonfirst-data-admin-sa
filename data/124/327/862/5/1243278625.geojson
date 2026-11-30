@@ -26,6 +26,12 @@
     "lbl:bbox":"41.11333,20.37827,41.15333,20.41827",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8853876042954: \"bfa7bf11-6295-4f6b-965e-c344ca834f9e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":108986
+        "gn:id":108986,
+        "ovtr:id":"bfa7bf11-6295-4f6b-965e-c344ca834f9e"
     },
     "wof:country":"SA",
     "wof:geomhash":"fb634e0e2b09eb0dc171e320c8a68fe6",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243278625,
-    "wof:lastmodified":1566638517,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Qa`",
     "wof:parent_id":1108720639,
     "wof:placetype":"locality",

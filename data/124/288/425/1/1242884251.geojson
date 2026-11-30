@@ -26,6 +26,12 @@
     "lbl:bbox":"42.47982,17.13932,42.51982,17.17932",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8329664736623: \"b2cedb44-e012-4104-aabb-b1846c01da02\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":110610
+        "gn:id":110610,
+        "ovtr:id":"b2cedb44-e012-4104-aabb-b1846c01da02"
     },
     "wof:country":"SA",
     "wof:geomhash":"4ea83ac36d8f49bb7a20f780f2cda39a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242884251,
-    "wof:lastmodified":1566638491,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abu at Tuyur",
     "wof:parent_id":1108720753,
     "wof:placetype":"locality",

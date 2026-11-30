@@ -26,6 +26,12 @@
     "lbl:bbox":"42.39856,27.84588,42.43856,27.88588",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8793430855753: \"93f2fcee-7793-42a6-b4ea-2208670be898\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":108240
+        "gn:id":108240,
+        "ovtr:id":"93f2fcee-7793-42a6-b4ea-2208670be898"
     },
     "wof:country":"SA",
     "wof:geomhash":"44af026dde278624d627621e3d9a4c6f",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1260066535,
-    "wof:lastmodified":1566638351,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baq`a' ash Sharqiyah",
     "wof:parent_id":1108720675,
     "wof:placetype":"locality",

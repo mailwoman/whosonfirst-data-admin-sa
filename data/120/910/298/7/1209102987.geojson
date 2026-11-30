@@ -26,6 +26,12 @@
     "lbl:bbox":"44.28213,25.70912,44.32213,25.74912",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8322350316252: \"a8b4ff2f-3f81-4809-ac04-aaf8f4c27e16\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":109050
+        "gn:id":109050,
+        "ovtr:id":"a8b4ff2f-3f81-4809-ac04-aaf8f4c27e16"
     },
     "wof:country":"SA",
     "wof:geomhash":"0638ba8d7b55af21b0837978986b7260",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209102987,
-    "wof:lastmodified":1566638334,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Murabba`",
     "wof:parent_id":1108720617,
     "wof:placetype":"locality",

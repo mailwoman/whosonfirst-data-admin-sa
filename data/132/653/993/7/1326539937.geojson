@@ -26,6 +26,12 @@
     "lbl:bbox":"41.78694,19.35111,41.82694,19.39111",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8447637367056: \"94b8d3f4-79f9-4283-b646-90fb9c6a4a2e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":108605
+        "gn:id":108605,
+        "ovtr:id":"94b8d3f4-79f9-4283-b646-90fb9c6a4a2e"
     },
     "wof:country":"SA",
     "wof:geomhash":"f0e3013fb94911559346491e31c60fe4",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326539937,
-    "wof:lastmodified":1566638165,
+    "wof:lastmodified":1796066469,
     "wof:name":"An Nu`man",
     "wof:parent_id":1108720633,
     "wof:placetype":"locality",

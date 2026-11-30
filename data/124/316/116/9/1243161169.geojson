@@ -26,6 +26,12 @@
     "lbl:bbox":"45.53444,25.64111,45.57444,25.68111",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8865037008846: \"253c3ff6-3f29-43c3-9efa-c4b2730075fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":413096
+        "gn:id":413096,
+        "ovtr:id":"253c3ff6-3f29-43c3-9efa-c4b2730075fc"
     },
     "wof:country":"SA",
     "wof:geomhash":"11a19e15aa4a4cb1ca5fe00ba8daa1fe",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243161169,
-    "wof:lastmodified":1566638518,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al `Awd",
     "wof:parent_id":1108720613,
     "wof:placetype":"locality",

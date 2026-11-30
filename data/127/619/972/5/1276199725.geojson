@@ -26,6 +26,12 @@
     "lbl:bbox":"39.97055,21.64083,40.01055,21.68083",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8103538748972: \"30949ac8-eb07-4b25-85f7-cd9c089e7ddf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":108908,
+        "ovtr:id":"30949ac8-eb07-4b25-85f7-cd9c089e7ddf",
         "wk:page":"Al_Qawba%60iyah"
     },
     "wof:country":"SA",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1276199725,
-    "wof:lastmodified":1566638281,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Qawba`iyah",
     "wof:parent_id":1108720727,
     "wof:placetype":"locality",

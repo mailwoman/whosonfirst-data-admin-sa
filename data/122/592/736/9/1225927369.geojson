@@ -26,6 +26,12 @@
     "lbl:bbox":"39.38108,22.1261,39.42108,22.1661",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8256966478133: \"fc70ed48-9272-4775-8f33-826e59d054fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":409739
+        "gn:id":409739,
+        "ovtr:id":"fc70ed48-9272-4775-8f33-826e59d054fc"
     },
     "wof:country":"SA",
     "wof:geomhash":"69ff9b00b4a27f408dcfdf513ac6d442",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225927369,
-    "wof:lastmodified":1566638549,
+    "wof:lastmodified":1796066469,
     "wof:name":"As Sadar",
     "wof:parent_id":1108720725,
     "wof:placetype":"locality",

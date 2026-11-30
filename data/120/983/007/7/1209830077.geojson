@@ -26,6 +26,12 @@
     "lbl:bbox":"43.31187,29.21554,43.35187,29.25554",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8747645914626: \"75718435-3c62-4462-9cd0-2d2804f09810\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":393677
+        "gn:id":393677,
+        "ovtr:id":"75718435-3c62-4462-9cd0-2d2804f09810"
     },
     "wof:country":"SA",
     "wof:geomhash":"0d784a03d48db209ca4dbef0c7fc9bcd",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209830077,
-    "wof:lastmodified":1566638311,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Hadaq",
     "wof:parent_id":1108720741,
     "wof:placetype":"locality",

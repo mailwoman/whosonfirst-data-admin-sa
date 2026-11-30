@@ -26,6 +26,12 @@
     "lbl:bbox":"39.8709,22.98615,39.9109,23.02615",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8307619393658: \"55c3ce30-a747-4b97-a877-b5fd2a63c7bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":410191
+        "gn:id":410191,
+        "ovtr:id":"55c3ce30-a747-4b97-a877-b5fd2a63c7bd"
     },
     "wof:country":"SA",
     "wof:geomhash":"fc3ddeff0cff44f4f68286491c991a1f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259878749,
-    "wof:lastmodified":1566638543,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Mazri`",
     "wof:parent_id":1108720607,
     "wof:placetype":"locality",

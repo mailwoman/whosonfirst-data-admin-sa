@@ -26,6 +26,12 @@
     "lbl:bbox":"43.96175,26.16273,44.00175,26.20273",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8251786381909: \"eae69466-ae62-4337-a553-086011109e5d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":103262
+        "gn:id":103262,
+        "ovtr:id":"eae69466-ae62-4337-a553-086011109e5d"
     },
     "wof:country":"SA",
     "wof:geomhash":"a393302a26857859484cc7a76f77dd8d",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1209625343,
-    "wof:lastmodified":1566638307,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wadi Abu `Ali",
     "wof:parent_id":1108720785,
     "wof:placetype":"locality",

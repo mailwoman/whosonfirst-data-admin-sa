@@ -26,6 +26,12 @@
     "lbl:bbox":"42.63,18.11333,42.67,18.15333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8772726892690: \"04faea3a-f826-4ef1-8e8d-114c9b97881d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":109972
+        "gn:id":109972,
+        "ovtr:id":"04faea3a-f826-4ef1-8e8d-114c9b97881d"
     },
     "wof:country":"SA",
     "wof:geomhash":"2fc5b10dc96a7227b66d4d8e8dc309d4",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310219995,
-    "wof:lastmodified":1566638413,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al `Azazah",
     "wof:parent_id":1108720533,
     "wof:placetype":"locality",

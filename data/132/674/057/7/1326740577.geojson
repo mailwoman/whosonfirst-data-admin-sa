@@ -26,6 +26,12 @@
     "lbl:bbox":"43.1386,17.93622,43.1786,17.97622",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8382932243437: \"fb2e867a-770f-4973-a05e-49ddf205961a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":109004
+        "gn:id":109004,
+        "ovtr:id":"fb2e867a-770f-4973-a05e-49ddf205961a"
     },
     "wof:country":"SA",
     "wof:geomhash":"25dda0a3eb130b8d103dd8a583985fae",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326740577,
-    "wof:lastmodified":1566638141,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Muthab",
     "wof:parent_id":1108720761,
     "wof:placetype":"locality",

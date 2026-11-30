@@ -26,6 +26,12 @@
     "lbl:bbox":"40.63,21.09667,40.67,21.13667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8778776202065: \"83858af9-6ea0-4fe2-b062-50956b63db44\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":107576
+        "gn:id":107576,
+        "ovtr:id":"83858af9-6ea0-4fe2-b062-50956b63db44"
     },
     "wof:country":"SA",
     "wof:geomhash":"400de7e75c3cd778edfa5ad0a9c25af2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259756913,
-    "wof:lastmodified":1566638546,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baqran",
     "wof:parent_id":1108720639,
     "wof:placetype":"locality",

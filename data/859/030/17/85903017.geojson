@@ -17,6 +17,28 @@
     "lbl:latitude":26.577229,
     "lbl:longitude":50.086121,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85903017 name=Tarut fort language=eng privateuse=colloquial: \"These rows name Tarut Castle, a building, and Darin, a separate village on the island, not the town.\"",
+            "property":"name:eng_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85903017 name=Tarot fort language=eng privateuse=colloquial: \"These rows name Tarut Castle, a building, and Darin, a separate village on the island, not the town.\"",
+            "property":"name:eng_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85903017 name=Taaroet fort language=eng privateuse=colloquial: \"These rows name Tarut Castle, a building, and Darin, a separate village on the island, not the town.\"",
+            "property":"name:eng_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85903017 name=T\u00e5r\u00f8t fort language=eng privateuse=variant: \"These rows name Tarut Castle, a building, and Darin, a separate village on the island, not the town.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85903017 name=Darin Fort language=eng privateuse=variant: \"These rows name Tarut Castle, a building, and Darin, a separate village on the island, not the town.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":26.580116,
     "mps:longitude":50.075357,
     "mz:hierarchy_label":0,
@@ -36,18 +58,13 @@
     ],
     "name:eng_x_colloquial":[
         "Taaroet",
-        "Taaroet fort",
-        "Tarot",
-        "Tarot fort",
-        "Tarut fort"
+        "Tarot"
     ],
     "name:eng_x_preferred":[
         "Tarut"
     ],
     "name:eng_x_variant":[
-        "Darin Fort",
-        "T\u00e5r\u00f8t",
-        "T\u00e5r\u00f8t fort"
+        "T\u00e5r\u00f8t"
     ],
     "qs:gn_fcode":"PPL",
     "qs:gn_local":0,
@@ -109,7 +126,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1660235720,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tarut",
     "wof:parent_id":1125781573,
     "wof:placetype":"neighbourhood",

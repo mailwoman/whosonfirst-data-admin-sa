@@ -26,6 +26,12 @@
     "lbl:bbox":"42.88533,16.91957,42.92533,16.95957",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8882162045491: \"5a94835a-cc8d-4849-b83a-4d99128f057e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":100308
+        "gn:id":100308,
+        "ovtr:id":"5a94835a-cc8d-4849-b83a-4d99128f057e"
     },
     "wof:country":"SA",
     "wof:geomhash":"414c4a5eaaee9b0a1022649301e68071",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1193250005,
-    "wof:lastmodified":1566638342,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zubarat Rashid",
     "wof:parent_id":1108720535,
     "wof:placetype":"locality",

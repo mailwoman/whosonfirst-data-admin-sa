@@ -26,6 +26,12 @@
     "lbl:bbox":"40.76527,31.04805,40.80527,31.08805",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8209234512406: \"78d60308-8ea5-43f1-9a28-31eca8ddcd3c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":391189
+        "gn:id":391189,
+        "ovtr:id":"78d60308-8ea5-43f1-9a28-31eca8ddcd3c"
     },
     "wof:country":"SA",
     "wof:geomhash":"2c85ca01e8bb31ad98b06d7863c2ca47",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326613099,
-    "wof:lastmodified":1566638145,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ibn Su`ayyid",
     "wof:parent_id":1108720651,
     "wof:placetype":"locality",

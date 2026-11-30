@@ -26,6 +26,12 @@
     "lbl:bbox":"45.14667,23.88,45.18667,23.92",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8989493631769: \"1dbfb1aa-b4ec-43b1-a387-2b6a5633af79\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":103177
+        "gn:id":103177,
+        "ovtr:id":"1dbfb1aa-b4ec-43b1-a387-2b6a5633af79"
     },
     "wof:country":"SA",
     "wof:geomhash":"8e1280aacb1d17ce21093cc44d876fe5",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293373631,
-    "wof:lastmodified":1566638241,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quday`an",
     "wof:parent_id":1108720637,
     "wof:placetype":"locality",

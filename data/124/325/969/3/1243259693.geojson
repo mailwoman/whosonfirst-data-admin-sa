@@ -26,6 +26,12 @@
     "lbl:bbox":"44.1122,26.04321,44.1522,26.08321",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8429383162530: \"c1949fa6-1f01-43b9-92b8-6df95b1fe531\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":109986
+        "gn:id":109986,
+        "ovtr:id":"c1949fa6-1f01-43b9-92b8-6df95b1fe531"
     },
     "wof:country":"SA",
     "wof:geomhash":"5f050a5c4ea757d64e899d0133ac7a66",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1243259693,
-    "wof:lastmodified":1566638502,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al `Awshaziyah",
     "wof:parent_id":1108720785,
     "wof:placetype":"locality",

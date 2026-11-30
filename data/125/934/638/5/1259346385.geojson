@@ -26,6 +26,12 @@
     "lbl:bbox":"42.69444,16.77194,42.73444,16.81194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8011795940114: \"a8ef5028-a96d-49b6-80f5-35c0c8354f8b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":410872
+        "gn:id":410872,
+        "ovtr:id":"a8ef5028-a96d-49b6-80f5-35c0c8354f8b"
     },
     "wof:country":"SA",
     "wof:geomhash":"adabb449ba1839040092ff63dfe8cd96",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259346385,
-    "wof:lastmodified":1566638543,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Wahlah",
     "wof:parent_id":1108720549,
     "wof:placetype":"locality",

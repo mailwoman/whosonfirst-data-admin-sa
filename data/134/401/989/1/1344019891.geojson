@@ -26,6 +26,12 @@
     "lbl:bbox":"40.33243,30.05446,40.37243,30.09446",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8244045880669: \"ef279c07-2c04-4e1a-85c9-4761837cced7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":392755
+        "gn:id":392755,
+        "ovtr:id":"ef279c07-2c04-4e1a-85c9-4761837cced7"
     },
     "wof:country":"SA",
     "wof:geomhash":"d64a928aad627b44c7458618644191d6",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1344019891,
-    "wof:lastmodified":1566638186,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ar Rafi`ah",
     "wof:parent_id":1108720757,
     "wof:placetype":"locality",

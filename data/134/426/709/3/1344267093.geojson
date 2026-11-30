@@ -26,6 +26,12 @@
     "lbl:bbox":"42.99969,27.06075,43.03969,27.10075",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8733906402686: \"583d2747-3740-406f-8aae-42d9e4330747\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":109399
+        "gn:id":109399,
+        "ovtr:id":"583d2747-3740-406f-8aae-42d9e4330747"
     },
     "wof:country":"SA",
     "wof:geomhash":"ff2bbb1f0926267c40b39c52420b1008",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1344267093,
-    "wof:lastmodified":1566638200,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Kihafah",
     "wof:parent_id":1108720661,
     "wof:placetype":"locality",

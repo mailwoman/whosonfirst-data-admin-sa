@@ -26,6 +26,12 @@
     "lbl:bbox":"43.11333,25.06333,43.15333,25.10333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8141868848781: \"cc2fc476-3de1-4579-a0d9-15a806d8f3e1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":107314
+        "gn:id":107314,
+        "ovtr:id":"cc2fc476-3de1-4579-a0d9-15a806d8f3e1"
     },
     "wof:country":"SA",
     "wof:geomhash":"4c2288f28dea481ec24559683ca6e655",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1193122751,
-    "wof:lastmodified":1566638341,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buqay`a' al Lu`a`ah",
     "wof:parent_id":1108720653,
     "wof:placetype":"locality",

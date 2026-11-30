@@ -27,6 +27,12 @@
     "lbl:bbox":"41.88,16.91333,41.92,16.95333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8810244887341: \"f635707d-e071-4fff-96bb-85902ebdfe01\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":107262
+        "gn:id":107262,
+        "ovtr:id":"f635707d-e071-4fff-96bb-85902ebdfe01"
     },
     "wof:country":"SA",
     "wof:geomhash":"e866cad2396ca244335f54ad9530a68f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327048169,
-    "wof:lastmodified":1566638155,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bu Tawq",
     "wof:parent_id":1108720697,
     "wof:placetype":"locality",

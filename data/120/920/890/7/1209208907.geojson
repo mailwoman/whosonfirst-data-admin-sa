@@ -26,6 +26,12 @@
     "lbl:bbox":"47.25482,24.18747,47.29482,24.22747",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8415907861339: \"7c718976-9b49-4a76-a183-ced545c4561a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":414172
+        "gn:id":414172,
+        "ovtr:id":"7c718976-9b49-4a76-a183-ced545c4561a"
     },
     "wof:country":"SA",
     "wof:geomhash":"b22224ce791d0331f3778ac9c931693b",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209208907,
-    "wof:lastmodified":1566638328,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Bad`",
     "wof:parent_id":1108720595,
     "wof:placetype":"locality",

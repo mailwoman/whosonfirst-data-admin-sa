@@ -26,6 +26,12 @@
     "lbl:bbox":"42.39667,18.64667,42.43667,18.68667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8890825660758: \"9646612e-0ac7-43ee-a89f-628946600611\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":110144
+        "gn:id":110144,
+        "ovtr:id":"9646612e-0ac7-43ee-a89f-628946600611"
     },
     "wof:country":"SA",
     "wof:geomhash":"a66c9cb84fd501113fe1ada1cae95d97",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243077811,
-    "wof:lastmodified":1566638484,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al `Abbas",
     "wof:parent_id":1108720533,
     "wof:placetype":"locality",

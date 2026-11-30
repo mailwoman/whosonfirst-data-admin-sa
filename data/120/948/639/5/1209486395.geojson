@@ -26,6 +26,12 @@
     "lbl:bbox":"39.55815,21.91668,39.59815,21.95668",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8661661619859: \"468a570a-42ca-4b3a-9145-f4d0e5ce6751\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":411324,
+        "ovtr:id":"468a570a-42ca-4b3a-9145-f4d0e5ce6751",
         "wk:page":"Al_Jid%60"
     },
     "wof:country":"SA",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1209486395,
-    "wof:lastmodified":1566638311,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Jid`",
     "wof:parent_id":1108720725,
     "wof:placetype":"locality",

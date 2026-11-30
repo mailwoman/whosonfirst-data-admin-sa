@@ -26,6 +26,12 @@
     "lbl:bbox":"43.35035,25.8233,43.39035,25.8633",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8668928175896: \"ce0b1ac0-b7c1-4b29-a641-0fd1ce855b2f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":103252
+        "gn:id":103252,
+        "ovtr:id":"ce0b1ac0-b7c1-4b29-a641-0fd1ce855b2f"
     },
     "wof:country":"SA",
     "wof:geomhash":"a06cacbd24a56e164e7ad877d97d2a66",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226127989,
-    "wof:lastmodified":1566638568,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qasr Ibn `Uqayyil",
     "wof:parent_id":1108720687,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"40.56148,21.11188,40.60148,21.15188",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8178471781489: \"fe0f89f7-a90a-400d-9bdf-665c81ce516a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":409543
+        "gn:id":409543,
+        "ovtr:id":"fe0f89f7-a90a-400d-9bdf-665c81ce516a"
     },
     "wof:country":"SA",
     "wof:geomhash":"0bc985e2b56ed55a766845a5c7318058",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343828767,
-    "wof:lastmodified":1566638192,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Abassah",
     "wof:parent_id":1108720639,
     "wof:placetype":"locality",

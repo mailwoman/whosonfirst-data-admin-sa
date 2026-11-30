@@ -26,6 +26,12 @@
     "lbl:bbox":"42.81536,17.0263,42.85536,17.0663",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8130414569195: \"2efcc906-0f8a-41e9-9ce3-def3899ce13b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":109949
+        "gn:id":109949,
+        "ovtr:id":"2efcc906-0f8a-41e9-9ce3-def3899ce13b"
     },
     "wof:country":"SA",
     "wof:geomhash":"18bc2fbd2650216de2e2a2f3f97f7d42",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343637737,
-    "wof:lastmodified":1566638179,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Ba`id",
     "wof:parent_id":1108720535,
     "wof:placetype":"locality",

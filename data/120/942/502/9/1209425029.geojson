@@ -26,6 +26,12 @@
     "lbl:bbox":"43.2344,16.78229,43.2744,16.82229",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8566384636759: \"e8aa6e12-7b40-4346-82ae-f03cea661187\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":108561
+        "gn:id":108561,
+        "ovtr:id":"e8aa6e12-7b40-4346-82ae-f03cea661187"
     },
     "wof:country":"SA",
     "wof:geomhash":"d6661d7b9c077f49165e43c77a07917a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209425029,
-    "wof:lastmodified":1566638332,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Aqim",
     "wof:parent_id":1108720579,
     "wof:placetype":"locality",

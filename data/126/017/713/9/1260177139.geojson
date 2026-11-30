@@ -26,6 +26,12 @@
     "lbl:bbox":"44.66109,25.08614,44.70109,25.12614",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8339798245877: \"74701f22-ed55-4d36-80bf-3849435ff511\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":100686
+        "gn:id":100686,
+        "ovtr:id":"74701f22-ed55-4d36-80bf-3849435ff511"
     },
     "wof:country":"SA",
     "wof:geomhash":"7cd728903cce3459f3cd04ee23df4084",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1260177139,
-    "wof:lastmodified":1566638353,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Usaylah",
     "wof:parent_id":1108720545,
     "wof:placetype":"locality",

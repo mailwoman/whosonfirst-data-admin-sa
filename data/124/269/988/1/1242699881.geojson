@@ -26,6 +26,12 @@
     "lbl:bbox":"47.31385,26.49818,47.35385,26.53818",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8176318370807: \"cba3d874-2345-4df5-93b2-2193d6c80b05\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":108199
+        "gn:id":108199,
+        "ovtr:id":"cba3d874-2345-4df5-93b2-2193d6c80b05"
     },
     "wof:country":"SA",
     "wof:geomhash":"bcac35e525fc8a8356f1115b9f8d00db",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1242699881,
-    "wof:lastmodified":1566638499,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ma`aqla",
     "wof:parent_id":1108720733,
     "wof:placetype":"locality",

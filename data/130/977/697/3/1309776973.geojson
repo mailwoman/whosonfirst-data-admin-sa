@@ -26,6 +26,12 @@
     "lbl:bbox":"40.39,22.4675,40.43,22.5075",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8627757522728: \"0b075047-3f5c-4ac4-975a-fe419028721e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":409715
+        "gn:id":409715,
+        "ovtr:id":"0b075047-3f5c-4ac4-975a-fe419028721e"
     },
     "wof:country":"SA",
     "wof:geomhash":"c363ab9b6b4fd7d6eb6931172afcb42c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309776973,
-    "wof:lastmodified":1566638451,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Mujamma`",
     "wof:parent_id":1108720639,
     "wof:placetype":"locality",

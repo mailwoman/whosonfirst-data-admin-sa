@@ -26,6 +26,12 @@
     "lbl:bbox":"44.01889,17.82278,44.05889,17.86278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8712322808049: \"aec48594-f73d-4dfa-b224-dcee517e66db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":400078
+        "gn:id":400078,
+        "ovtr:id":"aec48594-f73d-4dfa-b224-dcee517e66db"
     },
     "wof:country":"SA",
     "wof:geomhash":"433ab27a559368f600b8ef88606e0a38",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242696045,
-    "wof:lastmodified":1566638498,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qushayya",
     "wof:parent_id":1108720709,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"42.95957,16.52706,42.99957,16.56706",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8751363878459: \"6b028f8e-276b-4c51-a3bd-29c66b929e9d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":102069
+        "gn:id":102069,
+        "ovtr:id":"6b028f8e-276b-4c51-a3bd-29c66b929e9d"
     },
     "wof:country":"SA",
     "wof:geomhash":"97c1f14a0ef77c5d9ac6983174eaabbf",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259559717,
-    "wof:lastmodified":1566638529,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sha`ib adh Dhi'b",
     "wof:parent_id":1108720759,
     "wof:placetype":"locality",

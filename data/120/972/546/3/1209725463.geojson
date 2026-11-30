@@ -26,6 +26,12 @@
     "lbl:bbox":"42.58484,16.90296,42.62484,16.94296",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8046614992110: \"eea8dcbc-e522-4091-81f1-ddabed27c6e1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":0,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":103433
+        "gn:id":103433,
+        "ovtr:id":"eea8dcbc-e522-4091-81f1-ddabed27c6e1"
     },
     "wof:country":"SA",
     "wof:geomhash":"97c92f04534f4964688edccf7f92e50d",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1209725463,
-    "wof:lastmodified":1660235311,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaariyah",
     "wof:parent_id":1108720713,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"39.2725,23.72722,39.3125,23.76722",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8300646028312: \"68c84d83-a52a-4a5f-ada7-b3dea3204019\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":104584,
+        "ovtr:id":"68c84d83-a52a-4a5f-ada7-b3dea3204019",
         "wk:page":"Mahattat_al_Hafah"
     },
     "wof:country":"SA",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1327029211,
-    "wof:lastmodified":1566638153,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahattat al Hafah",
     "wof:parent_id":1108720671,
     "wof:placetype":"locality",

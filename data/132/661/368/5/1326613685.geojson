@@ -26,6 +26,12 @@
     "lbl:bbox":"39.74192,21.62547,39.78192,21.66547",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8311342720689: \"2e30d159-fde8-4d3d-9ed2-dd6b4a79b7a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":102187
+        "gn:id":102187,
+        "ovtr:id":"2e30d159-fde8-4d3d-9ed2-dd6b4a79b7a3"
     },
     "wof:country":"SA",
     "wof:geomhash":"1859d1f4f50a33c9a8e4f5f312d21581",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326613685,
-    "wof:lastmodified":1566638146,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Ayn Shams",
     "wof:parent_id":1108720587,
     "wof:placetype":"locality",

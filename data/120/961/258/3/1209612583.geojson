@@ -26,6 +26,12 @@
     "lbl:bbox":"48.58601,27.14121,48.62601,27.18121",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8478243670904: \"cce52c67-38c3-4f91-9e29-9694fe4de043\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":108804
+        "gn:id":108804,
+        "ovtr:id":"cce52c67-38c3-4f91-9e29-9694fe4de043"
     },
     "wof:country":"SA",
     "wof:geomhash":"3f7026bf9ef11857b14007b5017182df",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209612583,
-    "wof:lastmodified":1566638319,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Utayyiq",
     "wof:parent_id":1108720623,
     "wof:placetype":"locality",

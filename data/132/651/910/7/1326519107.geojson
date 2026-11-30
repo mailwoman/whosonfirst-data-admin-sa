@@ -26,6 +26,12 @@
     "lbl:bbox":"44.76266,26.31874,44.80266,26.35874",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8776478676401: \"6d01638a-1c62-438b-a683-69334b00e888\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":0,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":109255
+        "gn:id":109255,
+        "ovtr:id":"6d01638a-1c62-438b-a683-69334b00e888"
     },
     "wof:country":"SA",
     "wof:geomhash":"fc9618b6daec4afaf73c779a69a155cd",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1326519107,
-    "wof:lastmodified":1660235374,
+    "wof:lastmodified":1796066469,
     "wof:name":"Iliqah",
     "wof:parent_id":1108720667,
     "wof:placetype":"locality",

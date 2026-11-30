@@ -26,6 +26,12 @@
     "lbl:bbox":"44.72023,28.86497,44.76023,28.90497",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8717495656098: \"3477d04c-9bf8-49b6-89d8-5468d8707620\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":394322
+        "gn:id":394322,
+        "ovtr:id":"3477d04c-9bf8-49b6-89d8-5468d8707620"
     },
     "wof:country":"SA",
     "wof:geomhash":"7fb6be9676cfb6299dcecd317c290633",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209019015,
-    "wof:lastmodified":1566638307,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ash Shu`bah",
     "wof:parent_id":1108720741,
     "wof:placetype":"locality",

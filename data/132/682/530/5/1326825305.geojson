@@ -26,6 +26,12 @@
     "lbl:bbox":"43.69583,24.31083,43.73583,24.35083",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8839661310196: \"0567b117-c879-4b54-ae67-48f083d0932c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":399102
+        "gn:id":399102,
+        "ovtr:id":"0567b117-c879-4b54-ae67-48f083d0932c"
     },
     "wof:country":"SA",
     "wof:geomhash":"1d3bd5b540c6ea02853b13e0d15ce68b",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326825305,
-    "wof:lastmodified":1566638157,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al `Ukayshah",
     "wof:parent_id":1108720545,
     "wof:placetype":"locality",

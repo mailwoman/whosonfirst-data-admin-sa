@@ -26,6 +26,12 @@
     "lbl:bbox":"43.33,17.86333,43.37,17.90333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8545761954176: \"6d7f6403-9d07-45b4-b469-5a312c0aa097\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":101756
+        "gn:id":101756,
+        "ovtr:id":"6d7f6403-9d07-45b4-b469-5a312c0aa097"
     },
     "wof:country":"SA",
     "wof:geomhash":"97ae6673d7790d933eb58fda1455ee82",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260295095,
-    "wof:lastmodified":1566638353,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sum`ah",
     "wof:parent_id":1108720797,
     "wof:placetype":"locality",

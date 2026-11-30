@@ -26,6 +26,12 @@
     "lbl:bbox":"46.6182,29.06199,46.6582,29.10199",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8718972849336: \"e075b910-965c-4f86-9a8c-e53c24f8a52d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":108383
+        "gn:id":108383,
+        "ovtr:id":"e075b910-965c-4f86-9a8c-e53c24f8a52d"
     },
     "wof:country":"SA",
     "wof:geomhash":"351258736c6a14f6bba8f98badb3e477",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276573735,
-    "wof:lastmodified":1566638290,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ar Ruq`i",
     "wof:parent_id":1108720699,
     "wof:placetype":"locality",

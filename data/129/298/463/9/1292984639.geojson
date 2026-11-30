@@ -26,6 +26,12 @@
     "lbl:bbox":"45.79166,20.80977,45.83166,20.84977",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8215768836406: \"0e28a554-8b38-4866-b249-3a6c36cc7b69\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":103256
+        "gn:id":103256,
+        "ovtr:id":"0e28a554-8b38-4866-b249-3a6c36cc7b69"
     },
     "wof:country":"SA",
     "wof:geomhash":"338a94dab4580b84f00353104e93f6cf",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1292984639,
-    "wof:lastmodified":1566638259,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qasr Hamam",
     "wof:parent_id":1108720663,
     "wof:placetype":"locality",

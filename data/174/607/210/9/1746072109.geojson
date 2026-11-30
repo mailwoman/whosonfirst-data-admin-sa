@@ -11,6 +11,29 @@
     "iso:country":"SA",
     "lbl:latitude":24.692844,
     "lbl:longitude":46.684209,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 448609: \"Al \u2018Ulayy\u0101\tAl `Ulayya\tAl 'Ulayya,Al `Ulayya,Al \u2018Ulayy\u0101,Al \u2019Ulayya,al\u02bflya,\u0627\u0644\u0639\u0644\u064a\u0627\t24.69205\t46.68492\tP\tPPLX\tSA\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/448609"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db concordances (id=85907399, other_source='gp:id'): \"22725950\"",
+            "property":"wof:concordances"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=85907399, name='Al ulayya', language='eng'): \"Al ulayya\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=85907399, name='Al ''ulayya', language='eng'): \"Al 'ulayya\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=85907399, name='Al Olayya', language='eng'): \"Al Olayya\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":24.692844,
     "mps:longitude":46.684209,
     "mz:hierarchy_label":1,
@@ -22,6 +45,11 @@
     "name:eng_x_preferred":[
         "Al Olaya"
     ],
+    "name:eng_x_variant":[
+        "Al ulayya",
+        "Al 'ulayya",
+        "Al Olayya"
+    ],
     "src:geom":"whosonfirst",
     "src:lbl_centroid":"mapshaper",
     "wof:belongsto":[
@@ -32,6 +60,10 @@
         85676813
     ],
     "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":448609,
+        "gp:id":"22725950"
+    },
     "wof:country":"SA",
     "wof:created":1627413042,
     "wof:geomhash":"a20e2e62ccee7c799e155b245d869a0e",
@@ -52,7 +84,7 @@
     "wof:lang_x_spoken":[
         "ara"
     ],
-    "wof:lastmodified":1627685318,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Olaya",
     "wof:parent_id":421204501,
     "wof:placetype":"neighbourhood",

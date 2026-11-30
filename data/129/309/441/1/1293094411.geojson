@@ -26,6 +26,12 @@
     "lbl:bbox":"42.8002,25.18715,42.8402,25.22715",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8817103179918: \"6c043648-2b43-4e13-8e7c-bf4b5f88eb0d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":395179
+        "gn:id":395179,
+        "ovtr:id":"6c043648-2b43-4e13-8e7c-bf4b5f88eb0d"
     },
     "wof:country":"SA",
     "wof:geomhash":"06c7e12ae3d062b461c2dc6d3f82b55b",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293094411,
-    "wof:lastmodified":1566638238,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rufa'i` al Luhayb",
     "wof:parent_id":1108720645,
     "wof:placetype":"locality",

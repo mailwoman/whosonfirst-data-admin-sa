@@ -26,6 +26,12 @@
     "lbl:bbox":"41.25944,27.08213,41.29944,27.12213",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8312267219039: \"2eb6a59f-f41f-4649-8cb4-2e82a543693d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":395895
+        "gn:id":395895,
+        "ovtr:id":"2eb6a59f-f41f-4649-8cb4-2e82a543693d"
     },
     "wof:country":"SA",
     "wof:geomhash":"2727e2d3fecd4dc073a18e4add5a6b6b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242757265,
-    "wof:lastmodified":1566638494,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al `Uqlah",
     "wof:parent_id":1108720573,
     "wof:placetype":"locality",

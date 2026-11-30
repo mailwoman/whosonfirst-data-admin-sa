@@ -26,6 +26,12 @@
     "lbl:bbox":"41.79491,16.83048,41.83491,16.87048",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8325000904750: \"88e7addb-d4e0-4518-8582-91ddd1c15ec4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":102309
+        "gn:id":102309,
+        "ovtr:id":"88e7addb-d4e0-4518-8582-91ddd1c15ec4"
     },
     "wof:country":"SA",
     "wof:geomhash":"c67848f34c0455602f6c9d76a31fc402",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243044227,
-    "wof:lastmodified":1566638503,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sayr",
     "wof:parent_id":1108720697,
     "wof:placetype":"locality",

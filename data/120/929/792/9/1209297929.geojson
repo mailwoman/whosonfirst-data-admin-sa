@@ -27,6 +27,12 @@
     "lbl:bbox":"40.23389,22.08694,40.27389,22.12694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8670720560943: \"963e5ff1-b84a-48fc-861d-2758293ebc78\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -126,7 +132,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":106155
+        "gn:id":106155,
+        "ovtr:id":"963e5ff1-b84a-48fc-861d-2758293ebc78"
     },
     "wof:country":"SA",
     "wof:geomhash":"54e3c33dfed7be4cca9f7073bc4ce2fa",
@@ -140,7 +147,7 @@
         }
     ],
     "wof:id":1209297929,
-    "wof:lastmodified":1566638327,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hammah",
     "wof:parent_id":1108720587,
     "wof:placetype":"locality",

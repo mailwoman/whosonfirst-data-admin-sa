@@ -26,6 +26,12 @@
     "lbl:bbox":"43.49667,17.64667,43.53667,17.68667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8887930782119: \"3097ced5-ba6b-42d4-8be6-a991b56686b5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":108020
+        "gn:id":108020,
+        "ovtr:id":"3097ced5-ba6b-42d4-8be6-a991b56686b5"
     },
     "wof:country":"SA",
     "wof:geomhash":"b29927985df6ce456c4ef42bbef0fa51",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242695967,
-    "wof:lastmodified":1566638499,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Atf",
     "wof:parent_id":1108720797,
     "wof:placetype":"locality",

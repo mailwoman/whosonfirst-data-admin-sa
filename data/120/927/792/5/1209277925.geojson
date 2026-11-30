@@ -26,6 +26,12 @@
     "lbl:bbox":"42.82777,16.75594,42.86777,16.79594",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8485632967144: \"c5ab9ec4-b1e8-406c-af5a-aea287acacf4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":410989
+        "gn:id":410989,
+        "ovtr:id":"c5ab9ec4-b1e8-406c-af5a-aea287acacf4"
     },
     "wof:country":"SA",
     "wof:geomhash":"bdaa4aec72a76b45977c7a8720d4ed1d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209277925,
-    "wof:lastmodified":1566638329,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ra`shah",
     "wof:parent_id":1108720549,
     "wof:placetype":"locality",

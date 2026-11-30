@@ -26,6 +26,12 @@
     "lbl:bbox":"42.58771,17.25137,42.62771,17.29137",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8110735480949: \"166b9772-d713-4c71-ba9f-c2a11db86909\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":110625
+        "gn:id":110625,
+        "ovtr:id":"166b9772-d713-4c71-ba9f-c2a11db86909"
     },
     "wof:country":"SA",
     "wof:geomhash":"1adfb5636414fde09a1136c3158073bd",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276892261,
-    "wof:lastmodified":1566638283,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abu al Qa`a'id",
     "wof:parent_id":1108720753,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"41.86333,19.01333,41.90333,19.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8931757431863: \"300f847d-8c17-4007-8f1b-72dcd06a3a3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":101725
+        "gn:id":101725,
+        "ovtr:id":"300f847d-8c17-4007-8f1b-72dcd06a3a3b"
     },
     "wof:country":"SA",
     "wof:geomhash":"66808b86a4d13b04d697706f56b82dbd",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243085789,
-    "wof:lastmodified":1566638489,
+    "wof:lastmodified":1796066469,
     "wof:name":"Suq al `Ajamah",
     "wof:parent_id":1108720609,
     "wof:placetype":"locality",

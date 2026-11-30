@@ -26,6 +26,12 @@
     "lbl:bbox":"42.23292,27.25301,42.27292,27.29301",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8159531941640: \"401835c6-d301-41f1-a704-2b1dc68a421e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":395001
+        "gn:id":395001,
+        "ovtr:id":"401835c6-d301-41f1-a704-2b1dc68a421e"
     },
     "wof:country":"SA",
     "wof:geomhash":"64af5513abe51afb0fb6a0e3a9efb871",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209801849,
-    "wof:lastmodified":1566638331,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Jar`a'",
     "wof:parent_id":1108720661,
     "wof:placetype":"locality",

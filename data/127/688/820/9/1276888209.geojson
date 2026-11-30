@@ -26,6 +26,12 @@
     "lbl:bbox":"42.78,21.21333,42.82,21.25333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8964236897662: \"6da2899a-9a67-488c-bf8e-1f1898c5445c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":103376
+        "gn:id":103376,
+        "ovtr:id":"6da2899a-9a67-488c-bf8e-1f1898c5445c"
     },
     "wof:country":"SA",
     "wof:geomhash":"114ddeab070a79169ee426f04bfdc430",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276888209,
-    "wof:lastmodified":1566638279,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qa`iya",
     "wof:parent_id":1108720743,
     "wof:placetype":"locality",

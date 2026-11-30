@@ -26,6 +26,12 @@
     "lbl:bbox":"40.09694,30.04278,40.13694,30.08278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8760706331493: \"db21a051-65e0-4d05-a36e-045bf380eae1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":392931
+        "gn:id":392931,
+        "ovtr:id":"db21a051-65e0-4d05-a36e-045bf380eae1"
     },
     "wof:country":"SA",
     "wof:geomhash":"29947f50ec600ef71a134ef26be2848d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1277050001,
-    "wof:lastmodified":1566638291,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ad Dab`iyah",
     "wof:parent_id":1108720757,
     "wof:placetype":"locality",

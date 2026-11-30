@@ -26,6 +26,12 @@
     "lbl:bbox":"47.13274,23.96178,47.17274,24.00178",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8136658312583: \"0bfc6580-3cb2-4979-bb6c-cf6f5cd89ac5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":0,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":414855
+        "gn:id":414855,
+        "ovtr:id":"0bfc6580-3cb2-4979-bb6c-cf6f5cd89ac5"
     },
     "wof:country":"SA",
     "wof:geomhash":"b171d6849c51b320d08fbed4f154e499",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293195767,
-    "wof:lastmodified":1660235360,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Adhar",
     "wof:parent_id":1108720595,
     "wof:placetype":"locality",

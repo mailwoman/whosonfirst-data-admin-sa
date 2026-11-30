@@ -26,6 +26,12 @@
     "lbl:bbox":"42.06746,19.2468,42.10746,19.2868",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8704933497458: \"a1a9e511-1c0a-4f94-b5e9-34a516435032\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":109774
+        "gn:id":109774,
+        "ovtr:id":"a1a9e511-1c0a-4f94-b5e9-34a516435032"
     },
     "wof:country":"SA",
     "wof:geomhash":"e5e4fcadcb95f40a8c90bc0b7e0132b6",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260295105,
-    "wof:lastmodified":1566638353,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Gharrah",
     "wof:parent_id":1108720649,
     "wof:placetype":"locality",

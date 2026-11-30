@@ -26,6 +26,12 @@
     "lbl:bbox":"42.42434,25.34408,42.46434,25.38408",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8743377434002: \"702a1194-0ea2-4aac-93c2-b73a9988b19e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":395484
+        "gn:id":395484,
+        "ovtr:id":"702a1194-0ea2-4aac-93c2-b73a9988b19e"
     },
     "wof:country":"SA",
     "wof:geomhash":"4aab206586f8296b6688f6c9dfe31866",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293779569,
-    "wof:lastmodified":1566638248,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Quway`iyah",
     "wof:parent_id":1108720653,
     "wof:placetype":"locality",

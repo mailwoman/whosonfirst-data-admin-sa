@@ -26,6 +26,12 @@
     "lbl:bbox":"40.78444,21.03583,40.82444,21.07583",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8972786181226: \"adb33ac9-527a-48df-8713-20b9d8bb1c68\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":409570
+        "gn:id":409570,
+        "ovtr:id":"adb33ac9-527a-48df-8713-20b9d8bb1c68"
     },
     "wof:country":"SA",
     "wof:geomhash":"d16f4d3ca8e4fc9fad0fb496c5b15cd3",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259950909,
-    "wof:lastmodified":1566638538,
+    "wof:lastmodified":1796066469,
     "wof:name":"As Sunay`",
     "wof:parent_id":1108720639,
     "wof:placetype":"locality",

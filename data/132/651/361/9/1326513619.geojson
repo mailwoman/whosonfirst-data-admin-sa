@@ -26,6 +26,12 @@
     "lbl:bbox":"39.13541,22.32915,39.17541,22.36915",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8621556132699: \"27118e11-a875-4da9-bd90-8e88c5aa49b9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -64,6 +70,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":108979,
+        "ovtr:id":"27118e11-a875-4da9-bd90-8e88c5aa49b9",
         "wk:page":"Al_Qadimah"
     },
     "wof:country":"SA",
@@ -78,7 +85,7 @@
         }
     ],
     "wof:id":1326513619,
-    "wof:lastmodified":1566638142,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Qadimah",
     "wof:parent_id":1108720739,
     "wof:placetype":"locality",

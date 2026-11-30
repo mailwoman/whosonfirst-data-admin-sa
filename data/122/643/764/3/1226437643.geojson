@@ -26,6 +26,12 @@
     "lbl:bbox":"43.8775,24.56361,43.9175,24.60361",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8868794989548: \"ab5b3a50-3f19-45ff-962d-f65b73fbbda3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":399955
+        "gn:id":399955,
+        "ovtr:id":"ab5b3a50-3f19-45ff-962d-f65b73fbbda3"
     },
     "wof:country":"SA",
     "wof:geomhash":"d0e2a0c8a9425f554b1927bec4534d12",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226437643,
-    "wof:lastmodified":1566638550,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ar Radifah",
     "wof:parent_id":1108720545,
     "wof:placetype":"locality",

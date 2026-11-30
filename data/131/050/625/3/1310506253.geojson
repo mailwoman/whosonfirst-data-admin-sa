@@ -26,6 +26,12 @@
     "lbl:bbox":"40.56361,22.87139,40.60361,22.91139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8197516987847: \"384638f9-40e2-4962-a58f-4f741d263375\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":409876
+        "gn:id":409876,
+        "ovtr:id":"384638f9-40e2-4962-a58f-4f741d263375"
     },
     "wof:country":"SA",
     "wof:geomhash":"8325df4b275d5799789708c93a7e6e3c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310506253,
-    "wof:lastmodified":1566638416,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al `Ayn",
     "wof:parent_id":1108720607,
     "wof:placetype":"locality",

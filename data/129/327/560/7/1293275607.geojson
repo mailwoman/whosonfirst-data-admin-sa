@@ -26,6 +26,12 @@
     "lbl:bbox":"40.7148,21.20203,40.7548,21.24203",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8612011305439: \"ff488a63-22ef-4493-b3e6-8a4491381e0c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":409548
+        "gn:id":409548,
+        "ovtr:id":"ff488a63-22ef-4493-b3e6-8a4491381e0c"
     },
     "wof:country":"SA",
     "wof:geomhash":"6512a88efc8583e9ad3841ced97ce115",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293275607,
-    "wof:lastmodified":1566638263,
+    "wof:lastmodified":1796066469,
     "wof:name":"Za`faran",
     "wof:parent_id":1108720639,
     "wof:placetype":"locality",

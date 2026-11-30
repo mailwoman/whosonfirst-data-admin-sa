@@ -26,6 +26,12 @@
     "lbl:bbox":"39.77125,21.52794,39.81125,21.56794",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8716985013127: \"37104525-ace8-403d-a0c7-0e244bad3cd3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":0,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":411371,
+        "ovtr:id":"37104525-ace8-403d-a0c7-0e244bad3cd3",
         "wk:page":"Al_Muqayti%60"
     },
     "wof:country":"SA",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1360068791,
-    "wof:lastmodified":1660235399,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Muqayti",
     "wof:parent_id":1108720587,
     "wof:placetype":"locality",

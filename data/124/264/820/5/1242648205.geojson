@@ -26,6 +26,12 @@
     "lbl:bbox":"40.60431,21.06497,40.64431,21.10497",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8204776810483: \"85da3c7d-e1a6-4629-b085-aa0ba3864e60\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":108348,
+        "ovtr:id":"85da3c7d-e1a6-4629-b085-aa0ba3864e60",
         "wk:page":"Arya%60"
     },
     "wof:country":"SA",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1242648205,
-    "wof:lastmodified":1566638514,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arya`",
     "wof:parent_id":1108720639,
     "wof:placetype":"locality",
